@@ -1,0 +1,4 @@
+Index:
+  Background: Skip
+Diagnostics:
+  Suppress: "*"

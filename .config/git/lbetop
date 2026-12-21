@@ -1,0 +1,5 @@
+[user]
+	email = bestoflong123@gmail.com
+	name = longbetop
+[core]
+	sshCommand = ssh -i ~/.ssh/id_ed25519_lbetop -o IdentitiesOnly=yes

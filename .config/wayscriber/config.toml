@@ -1,0 +1,8 @@
+[keybindings]
+undo = ["U"]
+redo = ["Ctrl+R"]
+toggle_whiteboard = ["Ctrl+W > W"]
+toggle_blackboard = ["Ctrl+W > B"]
+return_to_transparent = ["Ctrl+W > T"]
+enter_text_mode = ["I"]
+pick_screen_color = ["T"]

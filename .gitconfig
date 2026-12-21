@@ -1,0 +1,10 @@
+[init]
+	defaultBranch = main
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/
+[includeIf "gitdir:~/**/github.com/lbetop/**"]
+	path = ~/.config/git/lbetop
+[includeIf "gitdir:~/**/github.com/lethaitongg/**"]
+	path = ~/.config/git/lethaitongg
+[core]
+	editor = nvim
