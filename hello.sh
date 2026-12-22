@@ -38,8 +38,12 @@ systemctl --user enable hyprpolkitagent.service hyprpaper.service hyprsunset.ser
 chsh -s /usr/bin/zsh
 
 # poss process
-git --git-dir=$DOTFILES --work-tree=$HOME config --local status.showUntrackedFiles no
+git --git-dir=$DOTFILES --work-tree=$HOME config --local status.showUntrackedFiles false
+git --git-dir=$DOTFILES --work-tree=$HOME config --local user.email lethaitongg@gmail.com
+git --git-dir=$DOTFILES --work-tree=$HOME config --local user.name tongle
+git --git-dir=$DOTFILES --work-tree=$HOME config --local core.sshCommand "ssh -i $HOME/.ssh/id_ed25519_lethaitongg -o IdentitiesOnly=yes"
 git --git-dir=$DOTFILES --work-tree=$HOME remote set-url origin git@github.com:lethaitongg/dotfiles.git
+git --git-dir=$DOTFILES --work-tree=$HOME config --local push.autoSetupRemote true
 git --git-dir=$DOTFILES --work-tree=$HOME update-index --skip-worktree $HOME/hello.sh $HOME/README.md
 rm -f $HOME/hello.sh $HOME/README.md
 
