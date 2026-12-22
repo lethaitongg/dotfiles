@@ -44,6 +44,4 @@ git --git-dir=$DOTFILES --work-tree=$HOME update-index --skip-worktree $HOME/hel
 rm -f $HOME/hello.sh $HOME/README.md
 
 # reload hyprland
-if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
-    hyprctl reload
-fi
+hyprctl reload
