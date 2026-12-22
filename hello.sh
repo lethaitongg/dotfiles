@@ -42,3 +42,8 @@ git --git-dir=$DOTFILES --work-tree=$HOME config --local status.showUntrackedFil
 git --git-dir=$DOTFILES --work-tree=$HOME remote set-url origin git@github.com:lethaitongg/dotfiles.git
 git --git-dir=$DOTFILES --work-tree=$HOME update-index --skip-worktree $HOME/hello.sh $HOME/README.md
 rm -f $HOME/hello.sh $HOME/README.md
+
+# reload hyprland
+if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
+    hyprctl reload
+fi
